@@ -3,7 +3,7 @@ defaultContentLanguage = 'pt'
 defaultContentLanguageInSubdir = false
 languageCode = 'pt-br'
 title = 'VAPB BLOG'
-theme = 'vapb-theme'
+theme = 'vapb-theme-github-style'
 paginate = 20
 
 [pagination]
@@ -58,3 +58,15 @@ paginate = 20
     noClasses = false
     style = "github-dark"
     tabWidth = 2 
+
+[params]
+  author = "VAPB"
+  github = "Vapb"
+  avatar = "/vapb-blog/images/profile.png"
+  headerIcon = "/vapb-blog/images/github-mark-white.png"
+  enableSearch = true
+  rss = true
+
+# o JSON é o índice usado pela busca
+[outputs]
+  home = ["html", "rss", "json"]
