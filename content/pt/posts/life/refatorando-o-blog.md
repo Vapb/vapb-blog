@@ -1,4 +1,5 @@
 ---
+summary: "Por que decidi parar de deixar a IA escrever meus posts e o que estou mudando aqui."
 title: "Refatorando o blog"
 author: "vapb"
 description: "Por que decidi parar de deixar a IA escrever meus posts e o que estou mudando aqui."
