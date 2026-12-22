@@ -3,7 +3,7 @@ title: "Refatorando o blog"
 author: "vapb"
 description: "Por que decidi parar de deixar a IA escrever meus posts e o que estou mudando aqui."
 date: 2026-11-15
-tags: ["Random"]
+tags: ["random"]
 tipo: "experiencia"
 ---
 

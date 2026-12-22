@@ -3,7 +3,7 @@ title: "SQL Cheatsheet: Queries Avançadas e Operações Essenciais"
 author: "vapb"
 description: "Cheatsheet prático de SQL (PostgreSQL)."
 date: 2025-12-21
-tags: ["database", "postgresql"]
+tags: ["sql", "postgresql"]
 toc: true
 aliases: ["/posts/sql-cheatsheet/"]
 ---

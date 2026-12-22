@@ -3,7 +3,7 @@ title: "Modelos de Preços EC2 e Ferramentas de Otimização de Custos"
 author: "vapb"
 description: "Guia sobre opções de preços EC2, ferramentas de otimização de custos e considerações de performance."
 date: 2025-09-28
-tags: ["aws", "ec2"]
+tags: ["aws"]
 toc: true
 aliases: ["/posts/ec2-pricing/"]
 ---

@@ -3,7 +3,7 @@ title: "Data Quality Fundamentals - Capítulo 3"
 author: "vapb"
 description: "Resumo do capítulo 3 de Data Quality Fundamentals: coleta de dados (logs de aplicação, respostas de API, dados de sensores), limpeza de dados e processamento batch vs. stream."
 date: 2026-08-30
-tags: ["data-quality-fundamentals"]
+tags: ["data-quality"]
 toc: false
 aliases: ["/posts/data-quality-fundamentals-cap3/"]
 ---

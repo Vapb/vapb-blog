@@ -2,7 +2,7 @@
 title: "Estante Virtual"
 date: 2026-09-21T10:00:00-03:00
 description: "Uma estante 3D no navegador com as lombadas, capas e colecionáveis dos meus livros de verdade"
-tags: ["hugo", "javascript", "css", "python", "projeto"]
+tags: ["projeto"]
 ---
 
 > 📚 **Veja ao vivo:** [Abrir a estante]({{< relref "/estante" >}})

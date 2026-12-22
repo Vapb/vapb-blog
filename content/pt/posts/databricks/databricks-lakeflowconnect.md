@@ -3,7 +3,7 @@ title: "Lakeflow Connect: ingestão, Delta Lake e medalhão"
 author: "vapb"
 description: "Anotações sobre o Lakeflow Connect: tipos de conectores (upload, standard e managed), como funcionam SaaS, CDC e community, métodos de ingestão (batch, incremental e streaming), tabelas UC/Delta e arquitetura medalhão."
 date: 2026-10-14
-tags: ["databricks", "lakeflow", "data-engineering"]
+tags: ["databricks", "data-engineering"]
 toc: true
 aliases: ["/posts/databricks-lakeflowconnect/"]
 ---

@@ -3,7 +3,7 @@ title: "PostgreSQL Extensions: funcionalidades e boas práticas"
 author: "vapb"
 description: "Guia completo sobre PostgreSQL extensions: gerenciamento, principais extensions, TLE e melhores práticas para produção."
 date: 2026-02-17
-tags: ["aurora", "postgresql", "rds"]
+tags: ["aws", "postgresql"]
 toc: true
 aliases: ["/posts/pg-extensions/"]
 ---

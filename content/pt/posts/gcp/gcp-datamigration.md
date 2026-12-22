@@ -3,7 +3,7 @@ title: "Database Migration Service: como migrar para o Cloud SQL"
 author: "vapb"
 description: "Os conceitos do Database Migration Service (DMS) do Google Cloud: connection profiles, migration jobs, migração one-time vs. contínua, dump e CDC, métodos de conectividade, validação e promoção do destino."
 date: 2026-09-28
-tags: ["gcp", "mysql", "cloud-sql", "database"]
+tags: ["gcp", "sql"]
 toc: true
 aliases: ["/posts/gcp-datamigration/"]
 ---
