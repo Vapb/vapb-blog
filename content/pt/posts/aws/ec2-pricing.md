@@ -1,4 +1,5 @@
 ---
+summary: "Opções de preço do EC2, ferramentas de otimização de custos e performance."
 title: "Modelos de Preços EC2 e Ferramentas de Otimização de Custos"
 author: "vapb"
 description: "Guia sobre opções de preços EC2, ferramentas de otimização de custos e considerações de performance."
