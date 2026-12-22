@@ -1,4 +1,5 @@
 ---
+summary: "Como o AWS DMS pode vencer o autovacuum sem alarde e transformar uma query de 9ms em 4s."
 title: "Quando o autovacuum não basta: um incidente com AWS DMS"
 author: "vapb"
 description: "Como um ambiente com AWS DMS pode silenciosamente vencer o autovacuum, corromper as estatísticas do planner e transformar uma query de 9ms em 4 segundos, e o que fazer a respeito."

@@ -1,4 +1,5 @@
 ---
+summary: "Data warehouse, data lake e lakehouse: o que muda entre eles e por que o lakehouse surgiu."
 title: "Data Warehouse, Data Lake e Lakehouse: a evolução"
 author: "vapb"
 description: "Diferenças entre data warehouse, data lake e lakehouse, o problema dos data silos, por que a arquitetura de duas camadas chegou ao limite operacional e como o lakehouse resolve isso. Bônus: onde o Databricks entra."

@@ -1,4 +1,5 @@
 ---
+summary: "Lakes e warehouses no GCP, parte 3: governança, IAM, BigQuery ML, medalhão, migração e custos."
 title: "Data Lakehouse no GCP (Parte 3): governança, ML e migração"
 author: "vapb"
 description: "Parte 3 do resumo do curso Build Data Lakes and Data Warehouses on Google Cloud: Knowledge Catalog, Sensitive Data Protection, IAM, BigQuery ML, Agent Platform, arquitetura medalhão, migração e custos."

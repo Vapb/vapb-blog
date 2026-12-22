@@ -1,4 +1,5 @@
 ---
+summary: "SCD tipos 1 e 2 com exemplos e implementação no Databricks com MERGE INTO e AUTO CDC."
 title: "Slowly Changing Dimensions (SCD) com exemplos no Databricks"
 author: "vapb"
 description: "O que são Slowly Changing Dimensions na modelagem dimensional, os tipos 1 e 2 com exemplos, e como implementar SCD no Databricks com MERGE INTO no Delta Lake e com AUTO CDC nas Lakeflow Spark Declarative Pipelines."

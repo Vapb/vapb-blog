@@ -1,4 +1,5 @@
 ---
+summary: "Extensions no PostgreSQL: gerenciamento, principais opções, TLE e boas práticas em produção."
 title: "PostgreSQL Extensions: funcionalidades e boas práticas"
 author: "vapb"
 description: "Guia completo sobre PostgreSQL extensions: gerenciamento, principais extensions, TLE e melhores práticas para produção."

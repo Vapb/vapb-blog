@@ -1,4 +1,5 @@
 ---
+summary: "Lakes e warehouses no GCP, parte 2: arquitetura do BigQuery, particionamento e clustering."
 title: "Data Lakehouse no GCP (Parte 2): BigQuery por dentro"
 author: "vapb"
 description: "Parte 2 do resumo do curso Build Data Lakes and Data Warehouses on Google Cloud: arquitetura do BigQuery (Dremel, Colossus, slots), storage nativo vs. data lake, particionamento, clustering e tabelas externas com Lakehouse."

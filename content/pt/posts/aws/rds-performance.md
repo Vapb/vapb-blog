@@ -1,4 +1,5 @@
 ---
+summary: "Amazon RDS: instâncias, tipos de storage EBS, auto-scaling e otimização de custos."
 title: "RDS PostgreSQL Fundamentals: Performance e Otimização"
 author: "vapb"
 description: "Amazon RDS: escolha de instâncias, tipos de armazenamento EBS, auto-scaling e estratégias de otimização de custos."

@@ -1,4 +1,5 @@
 ---
+summary: "Manutenção e upgrades no RDS e Aurora PostgreSQL, e as quatro estratégias de upgrade."
 title: "Upgrades no Amazon RDS e Aurora PostgreSQL: Guia Completo"
 author: "vapb"
 description: "Tudo sobre manutenção e upgrades no Amazon RDS e Aurora PostgreSQL. Entenda minor vs major versions, AMVU, Zero Downtime Patching e as quatro estratégias de upgrade: In-Place, Logical Replication, Blue/Green e DMS."
