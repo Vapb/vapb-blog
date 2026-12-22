@@ -3,7 +3,7 @@ title: "Objetos de dados do Databricks: tabelas, views, MVs e ST"
 author: "vapb"
 description: "Anotações sobre os objetos de dados do Databricks no Unity Catalog: hierarquia, tabelas managed e external, volumes, views, materialized views, streaming tables, funções e modelos, e quando usar cada um."
 date: 2026-10-25
-tags: ["databricks", "unity-catalog", "delta-lake", "lakeflow", "data-engineering", "sql"]
+tags: ["databricks", "data-engineering", "sql"]
 toc: true
 aliases: ["/posts/databricks-objetos-de-dados/"]
 ---

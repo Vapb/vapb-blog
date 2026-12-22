@@ -3,7 +3,7 @@ title: "Slowly Changing Dimensions (SCD) com exemplos no Databricks"
 author: "vapb"
 description: "O que são Slowly Changing Dimensions na modelagem dimensional, os tipos 1 e 2 com exemplos, e como implementar SCD no Databricks com MERGE INTO no Delta Lake e com AUTO CDC nas Lakeflow Spark Declarative Pipelines."
 date: 2026-10-25
-tags: ["data-engineering", "data-warehouse", "modelagem-dimensional", "kimball", "scd", "databricks", "delta-lake", "sql"]
+tags: ["data-engineering", "modelagem-de-dados", "databricks", "sql"]
 toc: true
 aliases: ["/posts/slowly-changing-dimensions/"]
 ---

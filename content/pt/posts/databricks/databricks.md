@@ -3,7 +3,7 @@ title: "Databricks Fundamentals: lakehouse, governança e IA"
 author: "vapb"
 description: "Anotações de fundamentos do Databricks: Spark vs. Databricks, formatos abertos (Delta e Iceberg), Lakeflow, Lakebase, Unity Catalog, AI Gateway e Genie."
 date: 2026-10-13
-tags: ["databricks", "lakehouse", "data-engineering"]
+tags: ["databricks", "data-engineering"]
 toc: true
 aliases: ["/posts/databricks/"]
 ---

@@ -3,7 +3,7 @@ title: "Junk Dimension: o que fazer com flags e indicadores soltos"
 author: "vapb"
 description: "O que é uma junk dimension na modelagem dimensional de Kimball, que problema ela resolve, como construir (com SQL) e como fica a tabela fato antes e depois."
 date: 2026-10-24
-tags: ["data-engineering", "data-warehouse", "modelagem-dimensional", "kimball", "sql"]
+tags: ["data-engineering", "modelagem-de-dados", "sql"]
 toc: true
 aliases: ["/posts/junk-dimension/"]
 ---

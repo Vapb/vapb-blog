@@ -3,7 +3,7 @@ title: "Data Lakehouse no GCP (Parte 2): BigQuery por dentro"
 author: "vapb"
 description: "Parte 2 do resumo do curso Build Data Lakes and Data Warehouses on Google Cloud: arquitetura do BigQuery (Dremel, Colossus, slots), storage nativo vs. data lake, particionamento, clustering e tabelas externas com Lakehouse."
 date: 2026-09-27
-tags: ["gcp", "bigquery", "gcp-lakehouse"]
+tags: ["gcp"]
 toc: true
 aliases: ["/posts/gcp-lakehouse-parte-2/"]
 ---

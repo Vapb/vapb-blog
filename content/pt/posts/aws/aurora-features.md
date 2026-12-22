@@ -3,7 +3,7 @@ title: "Aurora PostgreSQL: Por Dentro das Features Avançadas"
 author: "vapb"
 description: "Features avançadas do Aurora PostgreSQL: do storage distribuído ao Zero ETL."
 date: 2026-03-07
-tags: ["aurora", "aws", "postgresql"]
+tags: ["aws", "postgresql"]
 toc: true
 aliases: ["/posts/aurora-features/"]
 ---

@@ -3,7 +3,7 @@ title: "BigQuery: modelo mental, custo, acesso e carga de dados"
 author: "vapb"
 description: "O essencial do BigQuery: a hierarquia projeto > dataset > tabela, formas de acesso (console, bq, API), custo por bytes lidos, carga de dados e quando usar BigQuery ou Cloud SQL."
 date: 2026-10-02
-tags: ["gcp", "bigquery", "cloud-sql"]
+tags: ["gcp"]
 toc: true
 aliases: ["/posts/gcp-bigquery-fundamentos/"]
 ---

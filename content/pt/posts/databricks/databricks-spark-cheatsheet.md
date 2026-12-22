@@ -3,7 +3,7 @@ title: "Cheatsheet Spark para notebooks Databricks"
 author: "vapb"
 description: "Guia de consulta rápida de PySpark e Spark SQL para quem está começando com notebooks no Databricks: display, leitura e escrita, seleção, filtros, joins, agregações, window functions, Delta e dicas do notebook."
 date: 2026-10-17
-tags: ["databricks", "spark", "pyspark", "cheatsheet"]
+tags: ["databricks"]
 toc: true
 ---
 
