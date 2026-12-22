@@ -1,4 +1,5 @@
 ---
+summary: "Qualidade de dados no Databricks: constraints do Delta, expectations do SDP e Great Expectations."
 title: "Databricks: constraints, expectations e Great Expectations"
 author: "vapb"
 description: "Como garantir qualidade de dados no Databricks: constraints do Delta (NOT NULL, CHECK), expectations dos pipelines declarativos (Lakeflow SDP) e Great Expectations, com o papel de cada um, exemplos e quando combiná-los."

@@ -1,4 +1,5 @@
 ---
+summary: "Boas práticas de engenharia de dados no Databricks, do Unity Catalog ao CI/CD e aos custos."
 title: "Databricks: boas práticas e padrões de engenharia de dados"
 author: "vapb"
 description: "Boas práticas e padrões para engenharia de dados no Databricks: organização no Unity Catalog, armazenamento Delta, ingestão, transformação, qualidade, orquestração, compute, CI/CD, segurança e custos."

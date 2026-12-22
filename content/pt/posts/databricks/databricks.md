@@ -1,4 +1,5 @@
 ---
+summary: "Fundamentos do Databricks: lakehouse, Delta e Iceberg, Lakeflow, Unity Catalog e Genie."
 title: "Databricks Fundamentals: lakehouse, governança e IA"
 author: "vapb"
 description: "Anotações de fundamentos do Databricks: Spark vs. Databricks, formatos abertos (Delta e Iceberg), Lakeflow, Lakebase, Unity Catalog, AI Gateway e Genie."
