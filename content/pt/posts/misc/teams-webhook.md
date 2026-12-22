@@ -1,4 +1,5 @@
 ---
+summary: "Exemplo prático para configurar um webhook no Teams."
 title: Configurando um Webhook no Microsoft Teams
 author: "vapb"
 description: Exemplo prático para configurar um webhook no Teams.

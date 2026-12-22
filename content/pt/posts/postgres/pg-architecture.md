@@ -1,4 +1,5 @@
 ---
+summary: "Arquitetura do PostgreSQL: processos, memória e connection pooling."
 title: "Arquitetura do PostgreSQL: o motor por trás do seu banco"
 author: "vapb"
 description: "Mergulho profundo no modelo cliente-servidor do PostgreSQL, processos em background, arquitetura de memória e connection pooling."

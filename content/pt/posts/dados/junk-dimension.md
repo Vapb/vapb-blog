@@ -1,4 +1,5 @@
 ---
+summary: "O que é uma junk dimension no modelo de Kimball, que problema resolve e como construir em SQL."
 title: "Junk Dimension: o que fazer com flags e indicadores soltos"
 author: "vapb"
 description: "O que é uma junk dimension na modelagem dimensional de Kimball, que problema ela resolve, como construir (com SQL) e como fica a tabela fato antes e depois."

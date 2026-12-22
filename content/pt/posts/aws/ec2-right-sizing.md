@@ -1,4 +1,5 @@
 ---
+summary: "Tipos de instância EC2 e como fazer right-sizing."
 title: "Tipos de instância EC2 e right-sizing"
 author: "vapb"
 description: "Introdução aos tipos de instância EC2 e ao conceito de right-sizing."

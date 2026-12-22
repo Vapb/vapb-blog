@@ -1,4 +1,5 @@
 ---
+summary: "Recapitulação do curso de D3.js da freeCodeCamp."
 title: Data Visualization freeCodeCamp
 author: "vapb"
 description: Uma recapitulação do curso de D3.js da freeCodeCamp.

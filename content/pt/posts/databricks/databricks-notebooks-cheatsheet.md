@@ -1,4 +1,5 @@
 ---
+summary: "Consulta rápida de notebooks no Databricks: magic commands, Volumes, atalhos, SQL e Python."
 title: "Cheatsheet de notebooks Databricks: magic commands e Volumes"
 author: "vapb"
 description: "Guia de consulta rápida para quem está começando com notebooks no Databricks: magic commands, navegação no Unity Catalog, leitura de arquivos em Volumes com SQL e read_files, atalhos e como alternar entre SQL e Python."

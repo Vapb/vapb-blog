@@ -1,4 +1,5 @@
 ---
+summary: "JOINs, EXPLAIN, índices e connection pooling para resolver gargalos no PostgreSQL."
 title: "Performance no PostgreSQL: do diagnóstico à otimização"
 author: "vapb"
 description: "JOINs, EXPLAIN, índices e connection pooling: identifique e resolva gargalos no PostgreSQL."

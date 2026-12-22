@@ -1,4 +1,5 @@
 ---
+summary: "Tabelas, views, materialized views, streaming tables e volumes no Unity Catalog: quando usar cada um."
 title: "Objetos de dados do Databricks: tabelas, views, MVs e ST"
 author: "vapb"
 description: "Anotações sobre os objetos de dados do Databricks no Unity Catalog: hierarquia, tabelas managed e external, volumes, views, materialized views, streaming tables, funções e modelos, e quando usar cada um."

@@ -1,4 +1,5 @@
 ---
+summary: "Lakes e warehouses no GCP, parte 1: lakehouse, Cloud Storage, Iceberg, AlloyDB e federated queries."
 title: "Data Lakehouse no GCP (Parte 1): lake, warehouse e lakehouse"
 author: "vapb"
 description: "Parte 1 do resumo do curso Build Data Lakes and Data Warehouses on Google Cloud: data lake vs. data warehouse, data lakehouse, Cloud Storage, Apache Iceberg, AlloyDB e federated queries."

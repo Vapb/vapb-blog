@@ -1,4 +1,5 @@
 ---
+summary: "Disponibilidade no RDS: Multi-AZ, failover, snapshots, read replicas e recuperação de desastres."
 title: "RDS PostgreSQL: High Availability and Disaster Recovery"
 author: "vapb"
 description: "Guide to RDS availability: Multi-AZ configurations, failover mechanisms, snapshots, read replicas, and disaster recovery strategies for mission-critical databases."

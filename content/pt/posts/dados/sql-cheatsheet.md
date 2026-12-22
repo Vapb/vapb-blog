@@ -1,4 +1,5 @@
 ---
+summary: "Cheatsheet prático de SQL para PostgreSQL."
 title: "SQL Cheatsheet: Queries Avançadas e Operações Essenciais"
 author: "vapb"
 description: "Cheatsheet prático de SQL (PostgreSQL)."

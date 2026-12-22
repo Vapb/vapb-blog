@@ -1,4 +1,5 @@
 ---
+summary: "Introdução à normalização em bancos relacionais e às formas normais."
 title: "Normalização em Bancos de Dados Relacionais"
 author: "vapb"
 description: "Uma introdução ao conceito de normalização em bancos de dados relacionais e suas formas normais."

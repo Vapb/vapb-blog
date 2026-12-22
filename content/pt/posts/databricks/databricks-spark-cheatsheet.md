@@ -1,4 +1,5 @@
 ---
+summary: "Consulta rápida de PySpark e Spark SQL: leitura, joins, agregações, window functions e Delta."
 title: "Cheatsheet Spark para notebooks Databricks"
 author: "vapb"
 description: "Guia de consulta rápida de PySpark e Spark SQL para quem está começando com notebooks no Databricks: display, leitura e escrita, seleção, filtros, joins, agregações, window functions, Delta e dicas do notebook."

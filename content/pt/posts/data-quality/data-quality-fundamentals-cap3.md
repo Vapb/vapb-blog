@@ -1,4 +1,5 @@
 ---
+summary: "Cap. 3: coleta e limpeza de dados, e processamento batch vs. stream."
 title: "Data Quality Fundamentals - Capítulo 3"
 author: "vapb"
 description: "Resumo do capítulo 3 de Data Quality Fundamentals: coleta de dados (logs de aplicação, respostas de API, dados de sensores), limpeza de dados e processamento batch vs. stream."

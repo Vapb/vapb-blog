@@ -1,4 +1,5 @@
 ---
+summary: "Lakeflow Connect: tipos de conectores, métodos de ingestão e arquitetura medalhão."
 title: "Lakeflow Connect: ingestão, Delta Lake e medalhão"
 author: "vapb"
 description: "Anotações sobre o Lakeflow Connect: tipos de conectores (upload, standard e managed), como funcionam SaaS, CDC e community, métodos de ingestão (batch, incremental e streaming), tabelas UC/Delta e arquitetura medalhão."

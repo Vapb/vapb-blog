@@ -1,4 +1,5 @@
 ---
+summary: "Recursos avançados do Aurora PostgreSQL, do storage distribuído ao Zero ETL."
 title: "Aurora PostgreSQL: Por Dentro das Features Avançadas"
 author: "vapb"
 description: "Features avançadas do Aurora PostgreSQL: do storage distribuído ao Zero ETL."

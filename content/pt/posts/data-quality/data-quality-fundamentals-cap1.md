@@ -1,4 +1,5 @@
 ---
+summary: "Data Quality Fundamentals, cap. 1: por que qualidade de dados virou prioridade nos times de dados."
 title: "Data Quality Fundamentals - Capítulo 1"
 author: "vapb"
 description: "Resumo do primeiro capítulo do livro Data Quality Fundamentals (Barr Moses, Lior Gavish e Molly Vorwerck), sobre por que qualidade de dados se tornou prioridade nos times de dados."
