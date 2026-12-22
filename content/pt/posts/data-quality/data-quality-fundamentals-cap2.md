@@ -1,4 +1,5 @@
 ---
+summary: "Cap. 2: dados operacionais e analíticos, warehouses, lakes, métricas de qualidade e catálogo."
 title: "Data Quality Fundamentals - Capítulo 2"
 author: "vapb"
 description: "Resumo do capítulo 2 de Data Quality Fundamentals: dados operacionais vs. analíticos, data warehouses, data lakes, lakehouses, métricas de qualidade de dados e catálogo de dados."
