@@ -1,4 +1,5 @@
 ---
+summary: "O essencial do BigQuery: hierarquia, formas de acesso, custo, carga de dados e Cloud SQL."
 title: "BigQuery: modelo mental, custo, acesso e carga de dados"
 author: "vapb"
 description: "O essencial do BigQuery: a hierarquia projeto > dataset > tabela, formas de acesso (console, bq, API), custo por bytes lidos, carga de dados e quando usar BigQuery ou Cloud SQL."
