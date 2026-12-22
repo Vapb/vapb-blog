@@ -1,4 +1,5 @@
 ---
+summary: "WAL, replication slots e recovery conflicts: replicação física vs. lógica no RDS PostgreSQL."
 title: "Replicação PostgreSQL no RDS: Física vs Lógica"
 author: "vapb"
 description: "Entenda WAL, replication slots e recovery conflicts. Aprenda quando usar replicação física vs lógica no RDS PostgreSQL e evite problemas comuns de lag."
