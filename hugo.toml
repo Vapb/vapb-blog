@@ -66,6 +66,8 @@ paginate = 20
   headerIcon = "/vapb-blog/images/github-mark-white.png"
   enableSearch = true
   rss = true
+  # mostra "Modified" nos posts com lastmod diferente da data de criação
+  lastmod = true
 
 # o JSON é o índice usado pela busca
 [outputs]
