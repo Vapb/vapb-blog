@@ -74,7 +74,7 @@ Abaixo está a lista com todos os meus posts. Minha ideia é fazer várias itera
 | Google Cloud | `gcp-datamigration-postgresql` | A decidir | Pendente | — |
 | Dados | `normalization` | A decidir | Pendente | — |
 | Dados | `sql-cheatsheet` | A decidir | Pendente | — |
-| Dados | `dw-dl-lakehouse` | A decidir | Pendente | — |
+| Dados | `dw-dl-lakehouse` | Reescrever e resumir | Atualizado | 2026-12-26 |
 | Dados | `junk-dimension` | A decidir | Pendente | — |
 | Dados | `slowly-changing-dimensions` | A decidir | Pendente | — |
 | Databricks | `databricks` | A decidir | Pendente | — |
