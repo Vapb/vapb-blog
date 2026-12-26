@@ -41,8 +41,11 @@ Então voltou aquela pergunta na minha cabeça: *por que salvar isso? Um prompt 
 Sendo assim, bolei uma série de regras pelas quais vou passar meus posts até refatorar este blog por completo. Vejo isso até como uma **meta para 2027** :D
 
 {{< hint info >}}
-1. Um post só fica se eu for abrir de novo **daqui a 6 meses ou 1 ano**, ou se eu usar para **mostrar a alguém**. Por exemplo: "olha que conceito legal existe em computação" ou "eu tenho uma visualização para isso" :D
-2. **O conteúdo é todo meu.** A IA entra só para correção gramatical ou formatação. A *exceção* são os textos de certificação, como os estudos para AWS Data Engineer: a IA pode resumir o conteúdo para eu estudar para a prova, e eu vou melhorando à medida que faço simulados.
+1. **Esse post me ajudaria no futuro?** Ele precisa ter validade: eu vou reler ou mandar para alguém ler. Penso em um prazo de um ano: se não me vejo usando até lá, ele sai.
+2. **Uma LLM faria igual?** Se um prompt simples entrega o mesmo com facilidade, o post não precisa existir. Tem que ter algo meu: um erro, um caso real, uma opinião, um jeito de mostrar, algo interessante ou novo.
+3. **O escritor principal sou eu.** A IA pode formatar, corrigir e ajudar a escrever, mas um post nunca é 100% dela.
+
+**Exceção à regra 2:** resumos de estudo para provas e certificações, ou de um livro ou conteúdo que estou estudando. Gosto de escrever para fixar, então eles podem ser repetitivos e pouco originais. São anotações de estudo que quero acessar rápido pela internet, no meu blog. A IA pode ajudar a resumir.
 {{< /hint >}}
 
 ## O que muda
