@@ -62,33 +62,33 @@ Abaixo está a lista com todos os meus posts. Minha ideia é fazer várias itera
 | AWS | `rds-performance` | Remover, depois de aproveitar no post de RDS | A fazer | — |
 | AWS | `aurora-features` | Versão 2.0 | A fazer | — |
 | AWS | ~~`rds-aurora-overview`~~ | Remover | Removido | 2026-11-15 |
-| PostgreSQL | `autovacuum-dms-postgresql-incidente` | A decidir | Pendente | — |
-| PostgreSQL | `pg-architecture` | A decidir | Pendente | — |
-| PostgreSQL | `pg-performace` | A decidir | Pendente | — |
-| PostgreSQL | `pg-bloat` | A decidir | Pendente | — |
-| PostgreSQL | `pg-extensions` | A decidir | Pendente | — |
-| PostgreSQL | `rds-replication` | A decidir | Pendente | — |
-| PostgreSQL | `rds-upgrades` | A decidir | Pendente | — |
-| Google Cloud | `gcp-bigquery-fundamentos` | A decidir | Pendente | — |
-| Google Cloud | `gcp-lakehouse-parte-1` | A decidir | Pendente | — |
-| Google Cloud | `gcp-lakehouse-parte-2` | A decidir | Pendente | — |
-| Google Cloud | `gcp-lakehouse-parte-3` | A decidir | Pendente | — |
-| Google Cloud | `gcp-datamigration` | A decidir | Pendente | — |
-| Google Cloud | `gcp-datamigration-postgresql` | A decidir | Pendente | — |
-| Dados | `normalization` | A decidir | Pendente | — |
-| Dados | `sql-cheatsheet` | A decidir | Pendente | — |
+| PostgreSQL | `autovacuum-dms-postgresql-incidente` | Manter | Proposta | — |
+| PostgreSQL | `pg-architecture` | Remover | Proposta | — |
+| PostgreSQL | `pg-performace` | Remover | Proposta | — |
+| PostgreSQL | `pg-bloat` | Remover, levando as queries de diagnóstico para o post do incidente | Proposta | — |
+| PostgreSQL | `pg-extensions` | Remover | Proposta | — |
+| PostgreSQL | `rds-replication` | Remover | Proposta | — |
+| PostgreSQL | `rds-upgrades` | Fundir no novo post de RDS | Proposta | — |
+| Google Cloud | `gcp-bigquery-fundamentos` | Fundir no `gcp-lakehouse-parte-2` | Proposta | — |
+| Google Cloud | `gcp-lakehouse-parte-1` | Manter (estudo) | Proposta | — |
+| Google Cloud | `gcp-lakehouse-parte-2` | Manter (estudo) | Proposta | — |
+| Google Cloud | `gcp-lakehouse-parte-3` | Manter (estudo) | Proposta | — |
+| Google Cloud | `gcp-datamigration` | Manter (estudo) | Proposta | — |
+| Google Cloud | `gcp-datamigration-postgresql` | Manter (estudo) | Proposta | — |
+| Dados | ~~`normalization`~~ | Remover | Removido | 2026-12-26 |
+| Dados | ~~`sql-cheatsheet`~~ | Remover | Removido | 2026-12-26 |
 | Dados | `dw-dl-lakehouse` | Reescrever e resumir | Atualizado | 2026-12-26 |
-| Dados | `junk-dimension` | A decidir | Pendente | — |
-| Dados | `slowly-changing-dimensions` | A decidir | Pendente | — |
-| Databricks | `databricks` | A decidir | Pendente | — |
-| Databricks | `databricks-objetos-de-dados` | A decidir | Pendente | — |
-| Databricks | `databricks-lakeflowconnect` | A decidir | Pendente | — |
-| Databricks | `databricks-qualidade-de-dados` | A decidir | Pendente | — |
-| Databricks | `databricks-boas-praticas` | A decidir | Pendente | — |
-| Databricks | `databricks-spark-cheatsheet` | A decidir | Pendente | — |
-| Databricks | `databricks-notebooks-cheatsheet` | A decidir | Pendente | — |
-| Data Quality | `data-quality-fundamentals-cap1` | A decidir | Pendente | — |
-| Data Quality | `data-quality-fundamentals-cap2` | A decidir | Pendente | — |
-| Data Quality | `data-quality-fundamentals-cap3` | A decidir | Pendente | — |
-| Data Visualization | `d3js-learning` | A decidir | Pendente | — |
-| Misc | `teams-webhook` | A decidir | Pendente | — |
+| Dados | `junk-dimension` | Fundir com `slowly-changing-dimensions` | Proposta | — |
+| Dados | `slowly-changing-dimensions` | Fundir com `junk-dimension` | Proposta | — |
+| Databricks | `databricks` | Manter (estudo) | Proposta | — |
+| Databricks | `databricks-objetos-de-dados` | Manter (estudo) | Proposta | — |
+| Databricks | `databricks-lakeflowconnect` | Manter (estudo) | Proposta | — |
+| Databricks | `databricks-qualidade-de-dados` | Manter (estudo) | Proposta | — |
+| Databricks | `databricks-boas-praticas` | Remover | Proposta | — |
+| Databricks | `databricks-spark-cheatsheet` | Fundir com `databricks-notebooks-cheatsheet` | Proposta | — |
+| Databricks | `databricks-notebooks-cheatsheet` | Fundir com `databricks-spark-cheatsheet` | Proposta | — |
+| Data Quality | `data-quality-fundamentals-cap1` | Manter (estudo) | Proposta | — |
+| Data Quality | `data-quality-fundamentals-cap2` | Manter (estudo) | Proposta | — |
+| Data Quality | `data-quality-fundamentals-cap3` | Manter (estudo) | Proposta | — |
+| Data Visualization | `d3js-learning` | Remover | Proposta | — |
+| Misc | `teams-webhook` | Manter só se você ainda manda para alguém | Proposta | — |
