@@ -20,8 +20,7 @@ A versão atual volta ao grafo de outro jeito: em vez de uma simulação de for�
 
 ```
 VAPB BLOG ─▶ posts ─▶ seção ─▶ post
-          ├─▶ projetos ─▶ projeto
-          └─▶ sobre mim
+          └─▶ projetos ─▶ projeto
 ```
 
 - Os nós são ligados por **setas**, da esquerda para a direita; passar o mouse acende o **caminho da raiz até o nó**
