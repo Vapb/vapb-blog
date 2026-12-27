@@ -28,12 +28,6 @@ paginate = 20
     weight = 10
 
   [[languages.pt.menu.main]]
-    identifier = "about"
-    name = "Sobre Mim"
-    url = "about"
-    weight = 100
-
-  [[languages.pt.menu.main]]
     identifier = "projects"
     name = "Projetos"
     url = "projects"
