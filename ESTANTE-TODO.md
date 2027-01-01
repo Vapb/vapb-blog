@@ -41,6 +41,8 @@ Fotos vão em `static/images/estante/<pasta>/` (`lombada`, `capa-verso`, ...).
 - [ ] **As Esculturas sem Cabeça** (`esculturas-sem-cabeca`): falta verso da capa
 - [ ] **Monster Kanzenban Volume 4** (`monster-4`): falta verso da capa
 - [ ] **Battle Royale Omnibus Volume 5** (`battle-royale-5`): falta verso da capa
+- [ ] **Shigurui: Frenesi da Morte (Volume 4)** (`shigurui-4`): falta lombada, verso da capa
+- [ ] **Shigurui: Frenesi da Morte (Volume 5)** (`shigurui-5`): falta lombada, verso da capa
 
 ## random
 
